@@ -1,0 +1,526 @@
+--- PAGE 1 ---
+ 
+
+Misrep 4782130 |
+
+Narrative
+
+Mam) AT 2302Z]_ 14a |TOOK OFF FROM OKAS. AT 2313Z,._ 14a JHANDED OVER FROM THE
+LRE. FROM 2346Z TO 1902Z,[1.4a ICOLLECTED SIGINT VIA AIRHANDLER. FROM 0318Z TO
+1829Z{ 14a |SUPPORTED NAVCENT FOR OPERATION|__14a____|IVO ARABIAN
+GULF, STRAIT OF HORMUZ AND GULF OF OMAN. SEE ISR LINE 1. AT 0408Z,[_1.42 |
+RECEIVED A GUARD CALL. SEE GUARD CALL LINE 1. AT 0421Z,[44a IRECEIVED A GUARD
+CALL. SEE GUARD CALL LINE 2. AT 1141Z,[ 14a |RECEIVED A GUARD CALL. SEE GUARD
+CALL LINE 3. AT 1248Z,[1.4a | LOST LINK. SEE EMI LINE 1. AT 14142 1.48 LOST LINK. SEE
+EMI LINE 2. AT 1732Z[ 14a JOBSERVED A UAP. SEE OBS LINE 1. AT 1829Z,[ 14a | WAS
+CLEARED TO RTB. AT 1923Z,[4.4a [HANDED BACK TO THE LRE. AT 1958Z,| 14a [LANDED AT
+OKAS. FMV WAS EXPLOITED BY DGSI1. 20.9 MISSION HOURS, 15.2 IMINT HOURS, | IMINT
+TASKING PROSECUTED, 19.3 SIGINT HOURS, 1 SIGINT TASKING PROSECUTED, 2 TOTAL
+TASKINGS PROSECUTED
+
+Admin
+
+CLASSIFICATION
+
+* Classification: 7
+
+* Associated Caveats:
+
+* Classification Source (MS or Classification Guide ID); MULTIPLE SOURCES
+* Declassification Date (YY YYMMDD): 20450301
+
+OPERATION
+
++ Operation{ ta]
+
+* Domain: AIR
+
+* Operations Center: 609th
+
+* Major Command (MAJCOM): ACC
+
++ Combatant Command (COCOM): USCENTCOM
+
+MSGID
+
+* Report Type: MISREP
+* Originator (Unit or Squadron): 482ATKS
++ Submit Date (Auto-generated):
+
+a
+USCENTCOM MDR 26-0019 Approved for Release to AARO 01/26/26 001
+
+--- PAGE 2 ---
+ 
+
+MSNID
+
+¢ Tasking Order (ATO 44a |
+
++ Mission Type: AREC
+
+¢ ATO Mission Number:
+
+¢ Country Tasked: US - UNITED STATES
+* Service Tasked: A - AIR FORCE
+
+Poc
+
+POC
+
+Rank: SSgt
+
+Full Nameefe 1308)
+
+Unit: 482ATKS
+
+Wing: 432 AEW
+
+Phone Number:
+Emait{____ 3 5ebyey
+
+Service: Air Force
+Operations Center: 609 CAOC
+
+oc
+
+Rank: Ctr
+
+Full Name:[__3.5c, (66) _|
+
+Unit: 12AF, Det 3, PAROC
+
+Wing: Other
+
+Phone Number:[__3.5c, (by(6) _|
+
+Email a8)
+
+Service: Air Force
+Operations Center: Other
+
+APPROVER
+
+Rank: SrA
+
+Full Names, (b)(3), 130b, (b{6)
+
+Unit: 609th AOC
+
+Wing: Other
+
+Phone Number:[__3.5c,(by6)_]
+
+Email:[ 3.5066)
+Service: Air Force
+
+Operations Center: 609 CAOC
+
+°
+
+.
+
+(5 es (yey
+
+SeaaeaSa—__
+USCENTCOM MDR 26-0019 Approved for Release to AARO 01/26/26 002
+
+--- PAGE 3 ---
+INGEST
+
+« Rank: |
+* Full Name:
+
+¢ Unit:
+
++ Wing:
+
+* Phone Number:
+
+© Email:
+
+* Service:
+
+* Operations Center:
+
+ACEQUIP
+
+ACEQUIP
+* Aireraft Callsign{ 14a |
+
+Radar Name or Destination: -
+
+Radar Software Load or Mission Data: -
+
+Radar Warning Receiver (RWR) Name or Designator: -
+RWR Software Load or Mission Data: -
+
+MWS Name or Designator: -
+
+MWS Software Load or Mission Data: -
+
+IRCM Name or Designator: -
+
+IRCM Software Load or Mission Data: -
+
+ECM Name or Designator: - |
+ECM Software Load or Mission Data: -
+
+CMD Name or Designator: -
+
+Chaff Designator: - |
+Num Chaff or Cartridges: -
+
+Flare Designator: -
+
+* Num Flares: -
+
+Towed Decoy Name or Designator: -
+
+Towed Decoy Software Load or Mission Data: -
+
+Num Towed Decoys: -
+
+Type of Radar-Guided AAM: -
+
+Num Radar-Guided AAM: -
+
+* Type of IR-Guided AAM: - |
+*« Num IR-Guided AAM: -
+
+Gun Name or Designator: -
+
+Num Gun Rounds: -
+
++ Air-to-Ground Wpn to Include Num of Each: | 4(a)
+
+¢ TGT Pod Name or Designator: ANDAS4
+
+¢ Additional Avionics: AH_GMESH
+
+USCENTCOM MDR 26-0019 Approved for Release to AARO. 01/26/26 003
+
+--- PAGE 4 ---
+¢ Data Link: -
+¢ Gentext: -
+
+Timeline
+
+Landing
+
+e Last Land Location (ICAO Code): OKAS
+
+¢ Last Land Time: 161958:00ZSEP20
+
+¢ Last Engine Shutdown Time: 162008:00ZSEP20
+¢ Total Mission Time: 20 hours 56 minutes
+
+¢ Gentext/Additional Details: -
+
+Takeoff
++ Callsign: tae]
+
+¢ Number of Aircraft: |
+
+° Asset Type (Aircraft)
+
+° Aircraft Tail Number(s)3 14a _|
+
+¢ Takeoff Location (ICAO Code): OKAS
+¢ Takeoff Time DTG: 152302:00ZSEP20
+¢ Mode 3 (IFF Codes): -
+
+¢ Gentext/Additional Details: -
+¢ Mission Canceled:
+
+On Station
+
+Time On Station DTG: 152313:00ZSEP20
+Callsign: 14a__—sds
+
+JTAR Number: -
+
+Killbox (Location): -
+
+Mission Type: AREC
+
+JTAC Callsign: -
+
+Gentext/Additional Details: -
+
+Did not Arrive On Station:
+
+ISR
+
+¢ Time-on Station DTG: 160318:00ZSEP20
+* Time-off Station DTG: 161829:00ZSEP20
+¢ Aircraft Callsign: 14a
+
+¢ Msn Type: AREC
+
+Eas
+USCENTCOM MDR 26-0019 Approved for Release to AARO 01/26/26 004
+
+--- PAGE 5 ---
+* Primary Sensor: ANDAS4
+
+* Sensors Available: AH\GMESH
+
+* Tasking Type: PLANNED
+
+* Tasking or Request Number (JTAR#, AEM#, PRI#, or TIC#): -
+¢ BE Number (if NTISR): -
+
+* Tasked Start Point: 40RCQ3 {f.4a) {i.4a]
+
+* Activity Description: ISR
+
+* FMV or Image File Name (if NTISR): -
+
+GENTEXT/ISR
+* Gentext:3""@[i4a—— [COORDINATED WITH NAVCENT 24 HOURS PRIOR
+TO TAKE OFF. PRECOORD WAS SATISFACTORY. AT 03182, ARRIVED ON STATION ISO
+
+NAVCENTFOROPERATION ia TOC CTERIZE IRIN\RGCN VESSELS,
+UAS ACTIVITY, ACTIVITY OUTSIDE OF PORTS, AND TO ESTABLISH PATTERN OF LIFE.
+FROM 0318Z TO 1829Z,[74a_]JCONDUCTED SCANS IAW THE TARGET DECK IN THE
+ARABIAN GULF (AG). AT 0930Z,[ 74a JOBSERVED AN IR-SA-5 LAUNCHER IVO
+
+40RCPO4iaab Iida] ON ABU MUSA ISLAND. AT 1321Z,[ 44a JOBSERVED 2X POSSIBLE
+HOUDONG WPTG IVO (39RXL6(422(7.4a) DOCKED PIERSIDE. AT 0408Z,[14a JRECEIVED A
+GUARD CALL. SEE GUARD CALL LINE 1. AT 0421Z, 4a ]RECEIVED A GUARD CALL. SEE
+GUARD CALL LINE 2. AT 1141Z.[[74a ]RECEIVED A GUARD CALL. SEE GUARD CALL LINE 3.
+AT 1732Z,[4.4a ]OBSERVED NOTEWORTHY ACTIVITY. SEE OBS LINE 1. AT 1829Z,[ 44a ]WAS
+CLEARED OFF TASKING AND RETURNED TO BASE (RTB)
+
+ISR ASSET UTILIZATION
++ Supported Unit: NAVCENT
+
++ Supported Operation: OPERATION i4a
+
+* Precoord Time: 24 HOURS
+* Precoord Effectiveness: SATISFACTORY
+
+WEATHER
+* Weather: (U) WEATHER WAS NOT A FACTOR
+
+EFFECTIVENESS
+* Tasker:
+* Intel Gap Filled?: No
++ Gentext: -
+Off Station
+iS es
+
+USCENTCOM MDR 26-0019 Approved for Release to AARO- 01/26/26 005
+
+--- PAGE 6 ---
+* Time Off Station DTG: 161923:00ZSEP20
+* Total Time On Station: 20 hours 10 minutes
+
+GUARDCALL
+
+GUARDCALL DTG: 160408:00ZSEP20
+
+Aircraft Callsign:[ 148 ‘|
+
+Ground Station Callsign: IRANIAN AIR DEFENSE
+Aircraft Location: 40RCP74{4eP (14al
+
+Aircraft Heading: 360T
+
+Aircraft Altitude: FL180
+
+Aircraft Airspeed: -
+
+Number of Cails Noted from the Same Agency: 1
+Guardcall Tone: DIRECTIVE
+
+°
+
+GENTEXT/GUARDCALL
+
+* Gentext; MEME AT 0408Z,[ 14a ]WAS HAILED ON GUARD_14g_]FREQ BY IRANIAN AIR
+DEFENSE. STANDARD ORDERS GIVEN [14a RESPONDED WITH THE STANDARD
+RESPONSE. NO IMPACT TO MISSION
+
+GUARDCALL
+
+* GUARDCALL DTG: 160421:00ZSEP20
+
+Aircraft Callsign{_ 14a |
+
+Ground Station Callsign: IRANIAN AIR DEFENSE
+Aircraft Location: 40RCP741.4a) {1 4a]
+
+Aircraft Heading: 010M
+
+Aircraft Altitude: FL180
+
+Aircraft Airspeed: -
+
+Number of Calls Noted from the Same Agency: |
+Guardcall Tone: DIRECTIVE
+
+GENTEXT/GUARDCALL
+
++ Gentext: sammmmmims AT 0421Z,[T4a ]WAS HAILED ON GUARD[qag_]FREQ BY IRANIAN AIR
+DEFENSE. STANDARD ORDERS GIVEN [14a ]RESPONDED WITH THE STANDARD
+RESPONSE. NO IMPACT TO MISSION
+
+GUARDCALL
+
+* GUARDCALL DTG; 161141:00ZSEP20
++ Aircraft Callsign: 14a]
+
+SaaS
+USCENTCOM MDR 26-0019 Approved for Release to AARO 01/26/26 006
+
+--- PAGE 7 ---
+* Ground Station Callsign: IRANIAN AIR DEFENSE
++ Aircraft Location: 40RCP2
+
++ Aircraft Heading: 277 T
+
+« Aircraft Altitude: FL040
+
++ Aircraft Airspeed: -
+
+* Number of Calls Noted from the Same Agency: |
+
+* Guardeall Tone: PROFESSIONAL
+
+GENTEXT/GUARDCALL
+
+* Gentext: @8S@R§ AT 1141Z,[74a |WAS HAILED ON GUARD 243.000 FREQ BY IRANIAN AIR
+DEFENSE. STANDARD ORDERS GIVEN. [4.4a JRESPONDED, WITH STANDARD RESPONSE. NO
+
+IMPACT TO MISSION
+
+EMI
+
+* EMI Start DTG: 161248:00ZSEP20
+
+« EMI End DTG: 161259:00ZSEP20
+
++ Aircraft Callsign 4a]
+
+* Type of EMI: UNKNOWN
+
++ EMI Duration: 11 minutes
+
+« Aircraft Location: 39RXKO {4b 4a)
+¢ Aircraft Heading: 290 T
+
+* Aircraft Altitude: FL180
+
+¢ Aircraft Airspeed: 89 KIAS
+
+* Mission Changed: Flight Path Deviation
+* EMI Impact to System: Complete
+
++ EMI Location: 39RXK0 fi 4ab 4a
+
+* Affected System 41.49]
+
++ Frequency Affected:| 1.49 _|
+
+* Mission Impact: MEDIUM
+
+GENTEXT/EMI
+
+* Gentext: mmm AT 1248Z,[ 74a JEXPERIENCED LOST LINK TO POSSIBLE 44g _] 142 ]
+
+REGAINED LINK AT 1259Z. THIS RESULTED IN A MEDIUMIIMPACT TO THE MISSION
+
+JSIR 1D330412
+
+EMI
+
+¢ EMI Start DTG; 161414:00ZSEP20
++ EMI End DTG: 161441:16ZSEP20
+
+= ——SS ===
+USCENTCOM MDR 26-0019 Approved for Release to AARO|
+
+ 
+
+01/26/26 007
+
+--- PAGE 8 ---
+Aircraft Callsign:[_14a___|
+
+Type of EMI: UNKNOWN
+
+EMI Duration: 27 minutes
+
+Aircraft Location: 39RVM921,.4a891,4al
+Aircraft Heading: 264 T
+
+Aircraft Altitude: FL180
+
+Aircraft Airspeed: 120KIAS
+
+Mission Changed: Flight Path Deviation
+EMI Impact to System: Complete
+
+EMI Location: 39RVM947.4aB51,4al
+Affected System 14g |
+
+Frequency smecel
+
+Mission Impact: MEDIUM
+
+GENTEXT/EMI
+
+* Gentext: (NINN AT 1414Z,[ 44a JEXPERIENCED LOST LINK TO POSSIBLE 14g __|_1.4a |
+
+REGAINED 1441Z. THIS RESULTED IN A MEDIUM IMPACT TO THE MISSION
+
+JSIR ID330414
+
+OBSERVATION
+
+Observation DTG: 161732:00ZSEP20
+Aircraft Callsign:[__14a__|
+Aircraft Location: 39RVM5 1[1.4a/0(4,4al
+Aircraft Heading: -
+
+Aircraft Altitude: FL180
+
+Aircraft Airspeed: 90 KIAS
+
+Relative Bearing or Clock Position: -
+Range: -
+
+Killbox & Keypad: -
+
+Observed Activity Location: 39RVM5
+Observed Activity Description: UAP
+Method of Observation: FMV
+
+GENTEXT/OBSERVATION
+
+* Gentext: MRS AT 1732Z[1.4a JOBSERVED A UAP IVO 39RVMSI1[1,4aV [1.4]
+
+WEATHER
+
+(eye)
+
+SSS
+USCENTCOM MDR 26-0019 Approved for Release to AARO
+
+01/26/26 008
+
+--- PAGE 9 ---
+ 
+
+ 
+
+* Weather; (U) WEATHER WAS NOT A FACTOR
+
+USCENTCOM MDR 26-0019 Approved for Release to — 01/26/26 009
+
+ 
+
+\. Harrisor
+

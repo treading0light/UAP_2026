@@ -1,0 +1,3 @@
+all_files/*
+!all_files/*.txt
+all_files

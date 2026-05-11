@@ -1,0 +1,512 @@
+--- PAGE 1 ---
+ 
+
+Misrep 4472514
+
+Narrative
+
+a AT 0443z[ 14a [rooK OFF FROM OKAS. AT 0504z| 14a ANDED OVER FROM THE
+
+LRE. FROM.0631Z TO 0050Z 14a ROM 0552Z TO
+
+ud 6 fomonten NAVCENT TO OPERATION [__bii4a VO. ARABIAN
+GULF, STRAIT OF HORMUZ AND GULF OF OMAN. SI
+A GUARD CALL, SEE GUARD CALL LINE 1. AT 1830)
+AERIAL PHENOMENON. SEE OBS LINE 1. AT 19202Z,
+AERIAL PHENOMENON. SEE OBS LINE 2. AT 23452,
+AERIAL PHENOMENON. SEE OBS LINE 3. AT 0012Z. AS CLEARED TO RTB. AT 01242,
+
+[14a HANDED BACK TO THE LRE. AT 02002. ANDED AT OKAS. FMV WAS
+EXPLOITED BY DGS-1. 20.3 MISSION HOURS, 18.3 IMINT HOURS, 1 IMINT TASKING
+PROSECUTED, 18.3] 14a HOURS, 1 14a FASKING PROSECUTED, 2 TOTAL TASKINGS
+PROSECUTED
+
+  
+  
+    
+  
+  
+ 
+
+INE 1, AT 0615 RECEIVED
+OBSERVED AN UNIDENTIFIED
+BSERVED AN UNIDENTIFIED
+BSERVED AN UNIDENTIFIED
+
+Admin
+
+CLASSIFICATION
+
+* Classification:
+
+* Associated Caveats: iy
+
+* Classification Source (MS or Classification Guide ID): MULTIPLE SOURCES
+* Declassification Date (YYYYMMDD): 20450301
+
+OPERATION
+* Operation: (aida ——]
+
+* Domain: AIR
+
+* Operations Center: 609th
+
+* Major Command (MAJCOM): ACC
+
+« Combatant Command (COCOM): USCENTCOM
+
+MSGID
+
+* Report Type: MISREP
+* Originator (Unit or Squadron): 482ATKS
+* Submit Date (Auto-generated):
+
+ee
+ESS
+
+USCENTCOM MDR 26-0028 Approved for Release to AARO - FOUG/-PA applies 03/16/26 000001
+
+--- PAGE 2 ---
+MSNID
+
+* Tasking Order (ATO): AS
+
+* Mission Type: AREC
+
+« ATO Mission Number: ()(1)1,44
+
+¢ Country Tasked: US - UNITED STATES
+* Service Tasked: A - AIR FORCE
+
+Poc
+
+POC
+
+¢ Rank: 2d Lt
+
++ Full Names (53) 130.6)
+
+* Unit: 482 ATKS
+
+« Wing: 432 AEW
+
+* Phone Number: (3.56 (5x6) |
+
++ Email: seg)
+¢ Service: Air Force
+
+* Operations Center: 609 AOC Det |
+
+oC
+Rank: Ctr
+
+Full Name:[3.5¢. (bye) |
+
+Unit: 12 AF PAROC
+
+Wing: Other
+
+Phone Number: [35c, (bye) |
+
+Email: 3
+Service: Air Force
+
+Operations Center: Other
+
+«
+
+.
+
+APPROVER
+
+Rank: Capt
+
+Full Nampzb, (by(3), 130b, (bk)
+
+Unit: 609 AOC ISRD Unit Support
+Wing: Other
+
+Phone Number: [3.5 (ova) |
+
+Email:
+Service: Air Force
+
+Operations Center: 609 CAOC
+
+3.5c, (b\6)
+—O— Saas!
+
+USCENTCOM MDR 26-0028 Approved for Release to AARO - FOUG+PA applies
+
+ 
+
+03/16/26 000002
+
+--- PAGE 3 ---
+INGEST
+
+* Rank:
+
+* Full Name:
+
+« Unit:
+
+* Wing:
+
+¢ Phone Number:
+
+« Email:
+
+* Service:
+
+» Operations Center:
+
+ACEQUIP
+
+ACEQUIP
+
+Aircraft caisienl we |
+
+Radar Name or De ATO =
+
+Radar Software Load or Mission Data: -
+Radar Warning Receiver (RWR) Name or Designator: -
+RWR Software Load or Mission Data: -
+
+MWS Name or Designator: -
+
+MWS Software Load or Mission Data: -
+
+IRCM Name or Designator; -
+
+IRCM Software Load or Mission Data; -
+
+ECM Name or Designator: -
+
+ECM Software Load or Mission Data: -
+
+CMD Name or Designator: -
+
+Chall Designator: -
+
+Num Chaff or Cartridges: -
+
+Flare Designator: -
+
+Num Flares: -
+
+Towed Decoy Name or Designator: -
+
+Towed Decoy Software Load or Mission Data; -
+Num Towed Decoys: -
+
+Type of Radar-Guided AAM: -
+
+Num Radar-Guided AAM: -
+
+Type of IR-Guided AAM: -
+
+Num IR-Guided AAM: -
+
+Gun Name or Designator: -
+
+Num Gun Rounds: -
+
+Air-to-Ground Wpn to Include Num of Each: 1.4(a)
+TGT Pod Name or Designator: ANDAS4
+Additional Avionics: AH_GMESH
+
+«
+
+°
+
+USCENTCOM MDR 26-0028 Approved for Release to AARO - FOUO-LPA applies
+
+ 
+
+03/16/26 000003
+
+--- PAGE 4 ---
+* Data Link; -
+° Gentext: -
+
+Timeline
+
+On Station
+
+« Time On Station DTG: 160504:00ZJUL20
+* Callsign:
+
+¢ JTAR Number: -
+
+* Killbox (Location): -
+
+* Mission Type: AREC
+
+* JTAC Callsign: -
+
+* Gentext/Additional Details: -
+
+* Did not Arrive On Station:
+
+ISR
+
+Time-on Station DTG: 160552:00ZJUL20
+Time-off Station DTG: 170012:00ZJUL20
+Aircraft Callsign:
+
+Msn Type: AREC
+
+Primary Sensor: ANDAS4
+
+Sensors Available: AH\GMESH
+
+Tasking Type: PLANNED
+
+Tasking or Request Number (JTAR#, AEM#, PRI#, or TIC#): -
+BE Number (if NTISR): -
+
+Tasked Start Point: 39RVN3dja@y kaa
+Activity Description: ISR
+
+FMY or Image File Name (if NTISR): -
+
+GENTEXTASR
+
+° Gentext: mmm ts _{coonnnaren WITH NAVCENT 24 HOURS PRIOR
+TO TAKE OFF, PRECOURD-WA CTORY, AT 05522[ 4.42 ARRIVED ON STATION 150
+NAVCENT TO OPERATION[___ptda TO CONDUCT SCANS FOR IDENTIFIED
+[t4a,1.4g__ VESSELS TO ESTABLISH PATTERN OF LIFE, UAS ACTIVITY_AND
+CHARACTERIZE ACTIVITY OUTSIDE OF PORTS. FROM 0552Z TO O07 ae | ONDUCTED
+SCANS IAW THE TARGET DECK IN THE ARABIAN GULF (AG). AT 0615, CEIVED A
+GUARD CALL. SEE GUARD CALL LINE 1. AT 0645Z[ 44a PBSERVED 1X PROB NASER WAP.
+
+AT 1932Z,| 14a [OBSERVED 1X PROB SAFIR KISH IVO 39RUNG@é[qy ali KEACING EAST. AT
+21402[ 44a PBSERVED 1X POSS HOUDONG AND 1X POSS NASER DOCKED AT BUSHEHR
+
+(ey
+SEES
+
+USCENTCOM MDR 26-0028 Approved for Release to AARO - FOUG/ PA applies 03/16/26 000004
+
+ 
+
+--- PAGE 5 ---
+ 
+
+PORT IVO 39RVM igi ed kaT oo12z| sae fas CLEARED OFF TASKING AND RETURNED
+
+TO BASE (RTB)
+
+ISR ASSET UTILIZATION
+
++ Supported Unit; NAVCENT
+
+* Supported Operation: OPERATION
+¢ Precoord Time: 24 HOURS
+¢ Precoord Effectiveness: SATISFACTORY
+
+WEATHER
+
+* Weather: EXPLAIN WEATHERS EFFECT ON THE MISSION or WEATHER WAS NOT A
+
+FACTOR
+
+EFFECTIVENESS
+
+¢ Tasker:
+* Intel Gap Filied?: No
+* Gentext: -
+
+Off Station
+
+* Time Off Station DTG: 170124:00ZJUL20
+* Total Time On Station: 20 hours 20 minutes
+
+GUARDCALL
+
+¢ GUARDCALL DTG: 160615:00ZJUL20
+« Aircraft Callsign:
+¢ Ground Station Callsi:
+
+     
+
+q 1.4a, 1.4g
+
+* Aircraft Location: 39RON4# ay Rai ha
+
+* Aircraft Heading: 131M
+
+» Aircraft Altitude: FL 180
+
+* Aircraft Airspeed: -
+
+* Number of Calls Noted from the Same Agency: |
+* Guardcall Tone: Professional
+
+GENTEXT/GUARDCALL
+
++ Gentext; QI AT 06152[ 14a }VAS HAILED ON GUARD (o\ty.ea, oVAy1.49
+
+DEFENSE. ORDERS GIVEN: STANDARD CALL 140 RESPG
+RESPONSE. NO IMPACT TO MISSION
+
+INDED WITH THE STANDARD
+
+py
+
+ 
+
+cae
+
+USCENTCOM MDR 26-0028 Approved for Release to AARO - FOUO+PA applies 03/16/26 000005
+
+--- PAGE 6 ---
+OBSERVATION
+
+*
+
+Observation DTG: 161830:00ZJUL20
+Aircraft Callsign: 1.48
+
+Aircraft Location: 39RXK 34{ 1 {ayia
+Aircraft Heading: 152 M
+
+Aircraft Altitude: FL 200
+
+Aircraft Airspeed: 98 KIAS
+
+Relative Bearing or Clock Position: -
+Range: -
+
+Killbox & Keypad: -
+
+Observed Activity Location: 39RVM {fide
+Observed Activity Description: UAP
+Method of Observation: FMV
+
+GENTEXT/OBSERVATION
+
+ 
+
+* Gentext: [NNN AT 1830Z[ 4.42 JOBSERVED AN UNJDENTIFIED AERIAL PHENOMENON
+1VO 9RVM 3ifna Ratha
+
+WEATHER
+
+Weather: WEATHER WAS NOT A FACTOR,
+
+OBSERVATION
+
+°
+
+Observation DTG: 161920:00ZJUL20
+Aircratt Callsign;
+Aircraft Location;
+Aircraft Heading: 34 M
+
+Aircraft Altitude: FL 190
+
+Aircraft Airspeed: 90 KIAS
+
+Relative Bearing or Clock Position: -
+
+Range: -
+
+Killbox & Keypad: -
+
+Observed Activity Location: 39RUN Tian pai ha
+Observed Activity Description: UAP
+
+Method of Observation: FMV
+
+ 
+ 
+
+GENTEXT/OBSERVATION
+* Gentext: ( AT 19202[ 1.44 JOBSERVED AN UNIDENTIFIED AERIAL PHENOMENON
+TVO 39RUN Wit pat he
+(a yey
+ee,
+USCENTCOM MDR 26-0028 Approved for Release to AARO - FOUG+PA applies 03/16/26 000006
+
+--- PAGE 7 ---
+WEATHER
+* Weather: WEATHER WAS NOT A FACTOR
+
+Landing
+
+* Last Land Location (ICAO Code): OKAS
+
++ Last Land Time: 170200:00ZJUL20
+
+« Last Engine Shutdown Time: 170210:00ZJUL20
+* Total Mission Time: 21 hours 17 minutes
+
+* Gentext/Additional Details: -
+
+Takeoff
+
+* Number of Aircraft: 1
+
+* Asset Type (Aireraf}} {14a, (b)(1)1.49
+« Aircraft Tail Numbents)i{{4a, (by(4)1.4g
+* Takeoff Location (ICAO Code): OKAS
+
+¢ Takeoff Time DTG: 160443:00ZJUL20
+* Mode 3 (IFF Codes): -
+
+* Gentext/Additional Details: -
+
+* Mission Canceled:
+
+OBSERVATION
+
+Observation DTG: 162345:00ZJUL20
+
+Aircraft Calisign| tae |
+Aircraft Location: 39RUNG@@{(1) Raha ’
+Aircraft Heading: 331 M
+
+Aircraft Altitude: FL 191
+
+Aircraft Airspeed: 115 KIAS
+
+Relative Bearing or Clock Position: -
+
+Range: -
+
+Killbox & Keypad: -
+
+Observed Activity Location: 39RUN@B{a) Raitt ha
+
+Observed Activity Description: UAP
+
+Method of Observation: FMV
+
+.
+
+.
+
+.
+
+GENTEXT/OBSERVATION
+
+* Gentext: EN AT zs, v4 basenven AN UNIDENTIFIED AERIAL PHENOMENON
+TIVO 39RUNG6234236874
+
+ 
+
+ 
+
+USCENTCOM MDR 26-0028 Approved for Release to AARO - FOUG+PA applies 03/16/26 000007
+
+--- PAGE 8 ---
+WEATHER
+* Weather: WEATHER WAS NOT A FACTOR
+
+3.8¢,(b)(6)
+Sa
+
+USCENTCOM MDR 26-0028 Approved for Release to AARO - FOUG+PA applies 03/16/26 000008
+

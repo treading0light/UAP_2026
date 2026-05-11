@@ -1,0 +1,412 @@
+--- PAGE 1 ---
+SEGRE RE OSs PvE
+
+Misrep undefined-7528881
+
+Narrative
+
+4G} Pde) AT 0542Z,[ 14a | TOOK OFF LATE FROM OKAS. AT 0551Z,[_i.4a_]
+HANDED OVER FROM THE LRE. FROM 0614Z TO 2346Z,[_14a_|COLLECTED SIGINT VIA
+AIRHANDLER VERSION 2. FROM 0927Z TO 2121Z,[14a_|SUPPORTED OP PHANTOM FLEX
+IVO 38SMC36i.4a20z.4a] ISO MAG (SEE ISR 1). AT 2121Z,[ 14a_]WAS CLEARED TO RTB. AT
+0005Z,[~i.4a_ HANDED BACK TO THE LRE. AT 0036Z,[-i4a_JLANDED AT OKAS. FMV WAS
+EXPLOITED BY DGS 1.
+
+(SHRED 6} -M ission Narrative
+
+Admin
+
+CLASSIFICATION
+
+¢ Classification: SEGREF
+
+¢ Associated C aveats: Ri=O=0-Gie=e=
+
+¢ Classification Source (MS or Classification G uide ID): MULTIPLE SOURCES
+¢ Declassification Date (YY YYMMDD): 20470521
+
+OPERATION
+
+¢ Operation: INHERENT RESOLVE
+
+¢ Domain: AIR
+
+¢ Operations Center: 609th
+
+¢ Major Command (MAJCOM): ACC
+
+¢ Combatant Command (COCOM): USCENTCOM
+
+MSGID
+
+¢ Report Type: MISREP
+*¢ Originator (Unit or Squadron): 196 ATKS
+¢ Submit Date:
+
+ 
+
+MSNID
+3.5c, FOIA Exemption (b)(6)
+SESE eae eS
+MDR 25-0094 thru MDR 25-0099 / JS-250710-TM8S 10/17/25 001
+
+Approved for Release to AARO
+
+--- PAGE 2 ---
+¢ Tasking Order (ATO): AP
+
+* Mission Type: RECONNAISSANCE
+
+* ATO Mission Number:[ 1.4a |
+
+¢ Country Tasked: US - UNITED STATES
+¢ Service Tasked: A - AIR FORCE
+
+Poc
+
+POC
+
+¢ Rank: SrA
+
+© Full. Names [Exemptions (b)(3), 130b, (b)(6)
+
+¢ Unit: Unavailable
+
+¢ Wing: 163 AW
+
+* Phone Number: 014 Exemption|(b)(6)
+
++ Email:[ 355, FO Exemption 6) ]
+¢ Service: Air Force
+
+¢ Operations Center: 609 CAOC
+
+QC
+
+¢ Rank: Ctr
+
+¢ Full Nameisc, FOIA Exemption (b){6)
+
+¢ Unit: 12 AF PAROC
+
+¢ Wing: Other
+
+¢ Phone Number; f 014 Exemption] (b)(6)
+
+¢ Email: 3.5c, FOIA Exemption (b)(6)
+
+¢ Service: Air Force
+¢ Operations Center: Other
+
+APPROVER
+
+¢ Rank: TSgt
+
+© FullsName:£ xemptions (b)(3), 130b, (b)(6)
+
+* Unit: 609 AOC
+
+¢ Wing: Other
+
+¢ Phone Numbers}5c, F01A Exemption (b)(6)
+
+* Email:[ 3:5, F01a Exemption (by(6)___
+
+¢ Service: Air Force
+¢ Operations Center: 609 CAOC
+
+INGEST
+
+ 
+
+3.5c, FOIA Exemption (b)(6)
+
+SEGRE REO EE
+
+MDR 25-0094 thru MDR 25-0099 / JS-250710-TM8S
+
+Approved for Release to AARO
+
+Declassified by MG Richard A. Harrison
+USCENTCOM Chief of Staff
+Declassified on: 8 October 2025
+
+10/17/25 002
+
+--- PAGE 3 ---
+¢ Rank:
+
+¢ Full Name:
+
+¢ Unit:
+
+¢ Wing:
+
+¢ Phone Number:
+
+¢ Email:
+
+¢ Service:
+
+¢ Operations C enter:
+
+ACEQUIP
+
+ACEQUIP
+
+¢ Aircraft C allsign:| —14a__—|
+
+¢ Radar Name or Destination:
+
+¢ Radar Software Load or Mission Data:
+
+¢ Radar Warning Receiver (RWR) Name or Designator:
+¢ RWR Software Load or Mission Data:
+
+¢ MWS Name or Designator:
+
+¢ MWS Software Load or Mission Data:
+
+¢ IRCM Name or Designator:
+
+¢ IRCM Software Load or Mission Data:
+
+¢ ECM Name or Designator:
+
+¢ ECM Software Load or Mission Data:
+
+¢ CMD Name or Designator:
+
+¢ Chaff Designator:
+
+¢ Num Chaff or Cartridges:
+
+¢ Flare Designator:
+
+¢ Num Flares:
+
+¢ Towed Decoy Name or Designator:
+
+¢ Towed Decoy Software Load or Mission Data:
+¢ Num Towed Decoys:
+
+¢ Type of Radar-Guided AAM:
+
+¢ Num Radar-Guided AAM:
+
+¢ Type of IR-Guided AAM:
+
+¢ Num IR-Guided AAM:
+
+¢ Gun Name or Designator:
+
+¢ Num Gun Rounds:
+
+¢ Air-to-Ground Wpn to Include Num of Each:
+¢ TGT Pod Name or Designator: ANDAS4
+
+¢ Additional Avionics: AHv2
+
+¢ Data Link:
+3.5c, FOIA Exemption (b)(6)
+“SEGRE e-Senee
+MDR 25-0094 thru MDR 25-0099 / JS-250710-TM8S 10/17/25 003
+
+Approved for Release to AARO
+
+--- PAGE 4 ---
+¢ Gentext:
+
+Timeline
+
+Takeoff
+
++ Callsign ae]
+
+¢ Number of Aircraft: 1
+
+¢ Asset Type (A ircraft)! 1.4, 1.49|
+¢ Aircraft Tail Number(s):
+¢ Takeoff Location (ICAO Code): OKAS
+
+¢ Takeoff Time DTG: 200542:00ZMAY 22
+
+¢ Mode 3 (IFF Codes): 2232
+
+* Gentext/A dditional Details: 4S4R@L)AT 0542Z| 14a [TOOK OFF LATE FROM OKAS DUE TO
+COMM ISSUES.
+
+* Mission Canceled:
+
+ 
+ 
+   
+
+ 
+
+On Station
+¢ Time On Station DTG: 200551:00ZMAY 22
+
+*Callsign| 14a |
+
+¢ JTAR Number:
+
+¢ Killbox (Location): 89AS
+
+* Mission Type: RECONNAISSANCE
+¢ JTAC Callsign:
+
+¢ Gentext/A dditional Details:
+
+¢ Did not Arrive On Station:
+
+Off Station
+
+¢ Time Off Station DTG: 210005:00ZMAY 22
+¢ Total Time On Station: 18 hours 14 minutes
+¢ Gentext/A dditional Details:
+
+Landing
+
+¢ Last Land Location (ICAO Code): OKAS
+
+¢ Last Land Time: 210036:00ZMAY 22
+
+¢ Last Engine Shutdown Time: 210046:00ZMAY 22
+¢ Total Mission Time: 18 hours 54 minutes
+
+¢ Gentext/A dditional Details:
+
+ 
+
+3.5c, FOIA Exemption (b)(6)
+
+“SEGRE e-Senee
+MDR 25-0094 thru MDR 25-0099 / JS-250710-TM8S 10/17/25 004
+
+Approved for Release to AARO
+
+--- PAGE 5 ---
+ISR
+
+¢ Time-on Station DTG: 200927:00ZMAY 22
+¢ Time-off Station DTG: 202121:00ZMAY 22
+
+¢ Aircraft Callsign:
+¢ Msn Type: RECON
+
+1.4¢
+
+¢ Tasking Type: Planned
+
+* Tasking or Request Number (J TAR#, AEM#, PRI#, or TIC#| 14a |
+¢ BE Number (if NTISR):
+
+¢ Tasked Start Point: 38S MC 361.4al 20[1.4al
+
+¢ Activity Description: ISR
+
+¢ FMV or Image File Name (if NTISR):
+
+¢ EEIs Observed:
+
+¢ Number of EEIs:
+
+GENTEXT/ISR
+* Gentext: 4SWRBlY——iaa_ [COORDINATED WITH MAG 136 MINUTES PRIOR TO
+
+TAKE OFF. PRE-COORDINATION WAS SATISFACTORY DUE TO THE SUPPORTED UNIT
+PROVIDING ADEQUATE MISSION INFORMATION. AT 0927Z,{" 14a _JARRIVED ON OP
+
+[14a [SO MAGAND CONDUCTED FMV AND SI. AT 2121Z,[ 14a _|WAS CLEARED
+OFF STATION AND RETURNED TO BASE.
+
+ISR ASSET UTILIZATION
+¢ Supported Unit: MAG
+
+¢ Supported Operation: OR iaa
+¢ Precoord Time: 136 MINUTES
+¢ Precoord Effectiveness: SATISFACTORY
+
+WEATHER
+© Weather: (U) WEATHER WAS NOT A FACTOR
+
+EFFECTIVENESS
+
+¢ Tasker:
+¢ Intel Gap Filled?: Yes
+
+* Gentext: (GHREb} 14a |WAS EFFECTIVE.
+
+UAP
+3.5c, FOIA Exemption (b)(6)
+“SEGRE e-Senee
+MDR 25-0094 thru MDR 25-0099 / JS-250710-TM8S 10/17/25 005
+
+Approved for Release to AARO
+
+--- PAGE 6 ---
+CSR Sere
+
+¢ Initial Contact DTG: 202043:00ZMAY 22
+
+¢ MDS Type / Asset Type: UNK
+
+¢ Tail Number: UNK
+
+* Friendly Aircraft Location: 38S MC 85].4a] 77[.4a
+¢ Friendly Aircraft Altitude/Depth: 18,000FT
+¢ Friendly Aircraft Speed: -
+
+¢ Friendly Aircraft State: -
+
+¢ Training Range (If applicable): -
+
+¢ Operational Range: -
+
+¢ UAP Physical State: -
+
+¢ Number of UAP Sighted: 1
+
+¢ UAP Signatures:
+
+¢ UAP RF Frequency: -
+
+¢ UAP RF Duration: -
+
+¢ UAP Effects on Persons:
+
+¢ Full Name:
+
+¢ Email:
+
+¢ Phone Number (VOSIP/STE):
+
+¢ UAP First Seen Location: 38SMC79i.4a//01.4al
+
+ 
+
+¢ UAP Altitude, Depth, Velocity, and Trajectory (indicate estimated or measured): UNK
+
+GENTEXT/UAP
+
+* UAP Description (e.g., size, shape, color, markings, recognizable features): <S4RE=[ 14a
+[14a J|OBSERVED A UAP AT 2043Z FLY NORTH TO NORTH EAST AND FOLLOWED AS
+LONG AS POSSIBLE.[1.4a_|SCREENER COULD NOT GET A POSITIVE ID ON THE UAP.
+
+ 
+
+3.5c, FOIA Exemption (b)(6)
+
+ 
+
+ 
+
+=GEORET REPOS PE
+
+MDR 25-0094 thru MDR 25-0099 / JS-250710-TM8S
+
+Approved for Release to AARO
+
+10/17/25 006
+

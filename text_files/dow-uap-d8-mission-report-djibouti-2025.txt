@@ -1,0 +1,53 @@
+--- PAGE 1 ---
+ 
+
+1.4(a)
+
+ 
+
+--- PAGE 2 ---
+ 
+
+1.4(a)
+
+ 
+
+--- PAGE 3 ---
+ 
+
+1.4(a)
+
+ 
+
+--- PAGE 4 ---
+ 
+
+1.4(a)
+
+ 
+
+--- PAGE 5 ---
+ 
+
+1.4(a)
+
+ 
+
+--- PAGE 6 ---
+ 
+
+1.4(a)
+
+ 
+
+--- PAGE 7 ---
+GENTEXT/UAP
+
+¢ UAP Description (e.g., size, shape, color, markings, recognizable features): (G2@RE2-Rine:
+Wiig hieGhibiebhiteebies AT 16532, EMME OBS 2X ROUND WHITE HOT UAPS
+
+DY NAMIC SOUTH AT APPROX 240NM/HOUR IVO 358QT3423692957.
+
+¢ Gentext (UAP Event Description): GSGRBiy)RROaSGieeieSaaeee) AT 1653Z,
+GEAG «OBS 2X UAPS DYNAMIC SOUTH AT APPROX 240NM/HOUR IVO 35SQT3423692957.
+

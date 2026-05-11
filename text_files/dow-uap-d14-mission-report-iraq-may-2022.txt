@@ -1,0 +1,561 @@
+--- PAGE 1 ---
+Declassified by MG Richard A. Harrison
+USCENTCOM Chief of Staff
+
+SREREERE OSGi Declassified on: 8 October 2025
+Misrep undefined-7561279
+Narrative
+(SRB) AT 1355Z,[ 14a ]TOOK OFF FROM SIGONELLA AIRBASE (LICZ).
+AT 1424Z,[44a JHANDED OVER FROM THE LRE.
+FROM 1507Z TO 0906Z,[4.4a | COLLECTED SIGINT VIA AIRHANDLER.
+AT 1551Z,[1.4a |WAS ON STATION IN SRO TRACK (41EMD).
+
+FROM 1938Z TO 0230Z,[ 14a | CONDUCTED IMINT ISO 603 AOC\OP HUMMER SICKLE IVO
+41EMD IVO EASTERN MEDITERRANEAN. SEE ISR LINE 1.
+
+AT 2147Z,[44a ]WAS REACTED TO BY 1-3 ACFT, INCLUDING 1X POSS RFAF SU-30. SEE
+REACTION LINE 1.
+
+AT 0117Z, ONE POSSIBLE SMALL UAP WAS OBSERVED. SEE UAP LINE 1.
+
+AT 0011ZJ_1.4a JOBSERVED ONE PROBABLE SU-27/35 LANDING IVO AL ASSAD AFLD. SEE
+OBS LINE 1.
+
+AT 0230Z, WAS CLEARED TO RTB.
+
+AT 0616Z, WAS OFF STATION.
+
+AT 0934Z, HANDED BACK TO THE LRE.
+
+AT 1025Z, LANDED AT LRCT. FMV WAS EXPLOITED BY DGS-IN AND DGS4
+=(S/REEEDS) Mission Narrative
+
+Admin
+
+CLASSIFICATION
+
+3.5c, FOIA Exemption (b¥6
+
+MDR 25-0094 thru MDR 25-0099 / JS-250710-TM8S 10/17/25 001
+Approved for Release to AARO
+
+--- PAGE 2 ---
+* Classification: SEGRE?
+
+¢ Associated Caveats: REEPO-6Ste PVE
+
+¢ Classification Source (MS or Classification Guide ID): MULTIPLE SOURCES
+* Declassification Date (YYYYMMDD): 20470529
+
+OPERATION
+
+© Operation: 1.4a
+
+¢ Domain: AIR
+
+¢ Operations Center: 603rd
+
+¢ Major Command (MAJCOM): ACC
+
+¢ Combatant Command (COCOM): USEUCOM
+
+MSGID
+
+¢ Report Type: MISREP
+¢ Originator (Unit or Squadron): SOATKS
+¢ Submit Date:
+
+MSNID
+
+¢ Tasking Order (ATO): E149
+
+¢ Mission Type: ISR
+
+* ATO Mission Number:[7 4a |
+
+¢ Country Tasked: US - UNITED STATES
+¢ Service Tasked: A - AIR FORCE
+
+Poc
+
+POC
+
+¢ Rank: AIC
+
+* Fat Namezfemptions (61), 130, (b)(6)
+¢ Unit: 50 ATKS
+
+© Wing: 432 AEW
+
+© Phone Number;[Oia Exemption|(b\(6)
++ Email:
+
+¢ Service: Air Force
+¢ Operations Center: 609 CAOC
+
+Qc
+
+[5 5o, FOIA Exemption (bey)
+
+SECRET/RED TOUS PVE
+MDR 25-0094 thru MDR 25-0099 / JS-250710-TM8S
+Approved for Release to AARO
+
+10/17/25 002
+
+--- PAGE 3 ---
+¢ Rank: Ctr
+
+* Full Nameg.fc, FOIA Exemption (bys)
+
+¢ Unit: 12 AF PAROC
+
+¢ Wing: Other
+
+* Phone Number;oia Exemption |b)(6)
+
+* Email{____ 3.50, FOIA Exemption (bye)
+
+¢ Service: Air Force
+¢ Operations Center: Other
+
+APPROVER
+
+¢ Rank: SSgt
+
+* Full Naimeqia Exemptions (b)(3), 130p, (b)(6)
+
+* Unit: Unavailable
+
+¢ Wing: Other
+
+* Phone Number dia Exemptibn (b\6)
+
+° Email:[____3.5c, FOIA Exemption (by)
+¢ Service: Air Force
+
+° Operations Center: 603 AOC
+
+INGEST
+
+¢ Rank:
+
+¢ Full Name:
+
+° Unit:
+
+¢ Wing:
+
+¢ Phone Number:
+
+¢ Email:
+
+* Service:
+
+° Operations Center:
+
+ACEQUIP
+
+ACEQUIP
+¢ Aircraft Callsign:|__ 14a |
+
+¢ Radar Name or Destination: -
+
+¢ Radar Software Load or Mission Data: -
+
+¢ Radar Warning Receiver (RWR) Name or Designator: -
+¢ RWR Software Load or Mission Data: -
+
+° MWS Name or Designator: -
+
+¢ MWS Software Load or Mission Data: -
+
+3.5, FOIA Exemption (b\6)
+
+MDR 25-0094 thru MDR 25-0099 / JS-250710-TM8S 10/17/25 003
+Approved for Release to AARO
+
+--- PAGE 4 ---
+IRCM Name or Designator: -
+
+IRCM Software Load or Mission Data: -
+ECM Name or Designator: -
+
+ECM Software Load or Mission Data: -
+CMD Name or Designator: -
+
+Chaff Designator: -
+
+¢ Num Chaff or Cartridges: -
+
+Flare Designator: -
+
+Num Flares: -
+
+Towed Decoy Name or Designator: -
+Towed Decoy Software Load or Mission Data: -
+¢ Num Towed Decoys: -
+
+Type of Radar-Guided AAM: -
+
+¢ Num Radar-Guided AAM: -
+
+Type of IR-Guided AAM: -
+
+¢ Num IR-Guided AAM: -
+
+Gun Name or Designator: -
+
+¢ Num Gun Rounds: -
+
+Air-to-Ground Wpn to Include Num of Each: -
+TGT Pod Name or Designator: ANDAS4
+¢ Additional Avionics: AH\SAR
+
+¢ Data Link: -
+
+° Gentext:
+
+Timeline
+
+Takeoff
+
+. Callsign:| 14a |
+
+¢ Number of Aircraft: 1
+
++ Asset Type (aerate ise]
+
+¢ Aircraft Tail Number(s): | 14a _|
+
+¢ Takeoff Location (CAO Code): LICZ
+
+¢ Takeoff Time DTG: 291355:00ZMAY22
+* Mode 3 (IFF Codes):
+
+¢ Gentext/Additional Details:
+* Mission Canceled:
+
+Landing
+
+¢ Last Land Location (ICAO Code): LICZ
+¢ Last Land Time: 301025:00ZMAY22
+
+3.5c, FOIA Exemption (b)(6)
+
+MDR 25-0094 thru MDR 25-0099 / JS-250710-TM8S 10/17/25 004
+Approved for Release to AARO
+
+--- PAGE 5 ---
+“SECRET/REE TOUS, PVE
+
+« Last Engine Shutdown Time: 301035:00ZMAY22
+* Total Mission Time: 20 hours 30 minutes
+¢ Gentext/Additional Details:
+
+On Station
+
+¢ Time On Station DTG: 291551:00ZMAY22
+° Callsign:| 14a __ |
+
+¢ JTAR Number: -
+
+¢ Killbox (Location): -
+
+° Mission Type: XREC
+
+¢ JTAC Callsign: -
+
+° Gentext/Additional Details:
+
+¢ Did not Arrive On Station:
+
+Off Station
+
+¢ Time Off Station DTG: 300616:00ZMAY22
+¢ Total Time On Station: 14 hours 25 minutes
+© Gentext/Additional Details:
+
+ISR
+
+¢ Time-on Station DTG: 291938:00ZMAY22
+¢ Time-off Station DTG: 300230:00ZMAY22
+¢ Aircraft Callsign] 14a_|
+
+* Msn Type: TARGET DEV
+
+ 
+
+asking Type: PLANNED
+¢ Tasking or Request Number (JTAR#, AEM#, PRI#, or TIC#): -
+¢ BE Number (if NTISR): -
+¢ Tasked Start Point: 36SXD70(4ab31 4al
+¢ Activity Description: ISR
+¢ FMV or Image File Name (if NTISR): -
+¢ EEIs Observed: Yes
+
+« Number of EEIs: 10
+
+GENTEXT/ISR
+
+* Gentext: (S#REBYAT 1551Z, [44a JENTERED THEIR SRO TRACK INTO OP AREA 41EMD. AT
+1551Z,[ 44a |CONDUCTED TARGET DEVELOPMENT ON OP[____14a___] ISO. 603 AOC
+IVO 41EMD. FROM 1938Z TO 02302, [14a ]COLLECTED ON 39X TGTS: SYRIAN NAVY OPS
+
+3.5c, FOIA Exemption (b)(6
+
+MDR 25-0094 thru MDR 25-0099 / JS-250710-TM8S 10/17/25 005
+Approved for Release to AARO
+
+--- PAGE 6 ---
+Declassified by MG Richard A. Harrison
+USCENTCOM Chief of Staff
+
+—SGUERET ANSTO ASA — Declassified on: 8 October 2025
+
+ 
+
+AREA (36SXD70L4ab {14a), SYRIAN NAVY OPS AREA (36SYD39L4a54[14a), SYRIAN NAVY OPS
+AREA (36SYE37[L4aH I[.4a), SYRIAN NAVY OPS AREA (36SXE6814a40[i4al, SYRIAN NAVY OPS
+AREA (36SXD70[.4a5 31 4a), OPIR ISRAEL-LEBANON-SYRIA REGION DSA 2 E4YY
+(36SYD44i4ahdr4a), OPIR ISRAEL-LEBANON-SYRIA REGION DSA 2 E4YY
+(36SXD33[14aHIi4a), OPIR ISRAEL-LEBANON-SYRIA REGION DSA 2 E4YY
+
+(36SXA34L4a8 I[ 4a], OPIR ISRAEL-LEBANON-SYRIA REGION DSA 2 E4YY (36SYA5M4a8 41 4a],
+OPIR ISRAEL-LEBANON-SYRIA REGION DSA 2 E4YY (36SYD46f.4d46f.4a), OSIC LATAKIA
+NAVAL MON DSA (36SYE21[4al/{t4al, OSIC LATAKIA NAVAL MON DSA (36SYD24[L4ab LL 4ap,
+OSIC LATAKIA NAVAL MON DSA (36SYD6414ab 44a), OSIC LATAKIA NAVAL MON DSA
+(36SYE6 If,4al/ 4a), OSIC LATAKIA NAVAL MON DSA (36SYE21[4a/ 54a), BASSEL AL ASSAD
+INTL AFLD (36SYE67[.4a? I[.4a), 0426WRO0135 (37SBT48[L4a) 74a), TARTUS NAVAL BASE
+(36SYD62{4a6 #i4a), BEIRUT ARMY BKS FAKRIDINE (36SYC29[14ab I[4a), JUNIYAH ARMY
+BKS SARBA (36SYC4 ff 4ab64i.4al, RUMYAH PRISON (36SYC39L4ab41 4a), BEIRUT MILITARY
+FACILITY KARANTINA (36SYC3414ab44al, BAMLKAH SIGINT FACILITY (36SYD744eb 4a),
+BEIRUT POSSIBLE TERRORIST CNO FACILITY (36SYC32{,4e48i14a), IBN HANI COASTAL
+DEFENSE SITE (36SYE46L4a¥ 14a), BATRAH CD SITE (36SYE64i.4aP 34a), TARTUS NAVAL
+MSL SPT FAC (36SYD64{-4al/At4a), AL LADHIQIYAH ARMY BKS SE STAMO (36S YE 65[L4al
+30[i4al, 0426CA 1058 (37S BV 27[14a]05[L4al, AYN ASH SHARIQIYAH CD BDE HQ (37S BV 34{4al
+144a), ADIMAH COASTAL DEFENSE SITE SOUTHWEST (36SYD65i4a) 4a), AR RAWDAH
+COASTAL OBSERVATION POST (36SYD63{14a8414al, ASH SHAMIYAH CD SITE
+
+(36SYES53[.4a4 74a), ABU AFSAH CD SITE (36SYD6614ab&i14a), AL LADHIQIYAH SYRIAN
+NAVAL HEADQUARTER (36SYE5314aBO{L4a), TALL SUKAS CD SITE (36SYE6L4all OL4a),
+LATAKIA SCHOOL 81 (36SYE53{i4aB4i4a), AND JABLAH NAVAL ACADEMY
+
+(36SYE65L4all L4a], LOOKING FOR RFN SURFACE AND SUBSURFACE ROUTES, MUNITION
+HANDLING, AND PERSONNEL MOVEMENT. AT 1745Z, OBSERVED 1X SLAVA HEADING
+EAST I'VO 35SPU354a09.4al WHILE TRANSITING TO SP. AT 1808Z, 1X PROBABLE GORSHKOV
+FFG HEADING EAST IVO 36STD2%(4al/ Ti4alWHILE TRANSITING TO SP. AT 2104Z,[1.4a |
+OBSERVED A GENERATOR OR POSS RADAR DISH IVO 36SYE67tL4al2 I[,4al AT 2120Z, 1X A-50U
+MAINSTAY D AND 2X IL-38 OBSERVED PARKED IVO 36SYE68i,4a2-41.4al AT 0006Z, ONE
+PROBABLE IL-76 OBSERVED ACTIVE IVO 36SYE6&{i4al-i4a. AT 0011Z, ONE PROBABLE
+SU-27/35 OBSERVED LANDING IVO 36SYE6SL4a241 4a] AT 0029Z, ONE PROBABLE SU-27/35
+WAS OBSERVED TAKING OFF TO THE SOUTH. AT 0344Z, ONE PROBABLE GORSHKOV FFG,
+HULL 461 HEADED EAST IVO 36SUD7414a24i4al AT 0405Z ONE PROBABLE UDALOY I DD,
+HULL 626 HEADED EAST IVO 36STC84{4aP4i4al AT 0411Z ONE PROBABLE SLAVA CG, HULL
+055 HEADED EAST IVO 36STD7%4all Ar4al AT 0530Z, 1X PROBABLE UDALOY 1 DD, HULL 564
+HEADED WEST IVO 35SMU20((4all Ii4al AT 0230Z,[4.4a ]WAS CLEARED OFF TASKING AND
+RETURNED TO BASE (RTB).
+
+ISR ASSET UTILIZATION
+¢ Supported Unit: 603 AOC
+
+¢ Supported Operation: 0) a |
+
+¢ Precoord Time: -
+
+3.5c, FOIA Exemption (b)(6)
+
+MDR 25-0094 thru MDR 25-0099 / JS-250710-TM8S 10/17/25 006
+Approved for Release to AARO
+
+--- PAGE 7 ---
+Declassified by MG Richard A. Harrison
+USCEN hief of Staff
+
+SESE SSS Declassified on: 8 October 2025
+
+ 
+
+ 
+
+¢ Precoord Effectiveness: -
+
+WEATHER
+° Weather: <S4REE) WAS NOT A FACTOR
+
+EFFECTIVENESS
+
+¢ Tasker:
+¢ Intel Gap Filled?: No
+¢ Gentext:
+
+REACTION
+
+Initial Contact DTG: 292147:00ZMAY22
+Friendly Aircraft Location: 37S BV 34{7 4a] 14[1 4a]
+Friendly Aircraft Heading: 300
+
+Friendly Aircraft Altitude: FL243
+
+Friendly Aircraft Airspeed: 148KIAS
+
+# of Enemy Aircraft: 2
+
+Enemy Aircraft Type: SU-30
+
+Enemy Aircraft Nationality: RUSSIAN
+
+Source of ID: NTIG
+
+Enemy Aircraft Location:
+Enemy Aircraft Heading: 270
+
+Enemy Aircraft Altitude: FL 190
+
+Enemy Aircraft Airspeed: -
+
+Description of Enemy Formation: -
+
+ESM (Yes, No): No
+
+¢ Countermeasures Employed: NONE
+
+RSLTREACTION
+
+¢ REACTION DTG:
+
+« Num AA Weapons Employed:
+
+¢ Num Enemy Aircraft Engaged:
+¢ Friendly Weapons Employed:
+
+¢ Num Enemy Aircraft Damaged:
+¢ Num Enemy Aircraft Destroyed:
+¢ Enemy Weapons Employed:
+
+° Results Observed:
+
+3.5c, FOIA Exemption (bX6)
+
+SHCREPREPTOURIVET
+MDR 25-0094 thru MDR 25-0099 / JS-250710-TM8S 10/17/25 007
+Approved for Release to AARO
+
+--- PAGE 8 ---
+Declassified by MG Richard A. Harrison
+USCENTCOM Chief of Staff
+SESRET ESTOS Declassified on: 8 October 2025
+
+ 
+
+GENTEXT/REACTION
+
+* Gentext:6/AT 2147Z,[ 44a ] WAS REACTED TO BY 1-3 ACFT, INCLUDING 1X POSS
+REAF SU-30, THAT GOT APPROXIMATELY 5NM FROM THE ACFT APPROACHED
+WESTWARD FROM THE SYRIAN COAST, FLEW DIRECTLY UNDER[_44a_JORBIT (FL190, VS
+[4a ]FL243) FOR APPROXIMATELY 2 MIN, FLEW SOUTH FOR ABOUT 10NM, AND THEN
+RETURNED WEST. THERE WAS NO IMPACT TO THE MISSION. THEN CONTINUED
+MISSION AS PLANNED.[ 1.4a DID NOT VISUALLY ACQUIRE THE REPORTED ACFT.
+
+WEATHER
+¢ Weather: (U) WEATHER WAS NOT A FACTOR.
+
+UAP
+
+Initial Contact DTG: 300117:00ZMAY22
+
+MDS Type / Asset Type:[1.4a, 1.49]
+
+Tail Number:[1.4a, 1.49]
+
+Friendly Aircraft Location: 36SXD99%{4a) 94a]
+Friendly Aircraft Altitude/Depth: FL240
+Friendly Aircraft Speed: 142 KIAS
+
+Friendly Aircraft State: -
+
+Training Range (If applicable): -
+
+Operational Range: -
+
+UAP Physical State: -
+
+Number of UAP Sighted: 1
+
+UAP Signatures: No
+
+UAP RF Frequency: -
+
+UAP RF Duration: -
+
+UAP Effects on Persons:
+
+Full Name:
+
+Email:
+
+Phone Number (VOSIP/STE):
+
+UAP First Seen Location: 37SBV28[1 4all [14a
+
+* UAP Altitude, Depth, Velocity, and Trajectory (indicate estimated or measured): -
+
+GENTEXT/UAP
+
+* UAP Description (e.g., size, shape, color, markings, recognizable features): G#REB)__14a__|
+| 14a |OBSERVED A UAP AT 0117Z FLY NORTH TO NORTH EAST AND FOLLOWED AS LONG
+AS POSSIBLE.[ 14a JSCREENER COULD NOT GET A POSITIVE ID ON THE UAP.
+
+OBSERVATION
+3.5c, FOIA Exemption (b)(6
+SHCREPRELTOChS yn
+MDR 25-0094 thru MDR 25-0099 / JS-250710-TM8S 10/17/25 008
+
+Approved for Release to AARO
+
+--- PAGE 9 ---
+Declassified by MG Richard A. Harrison
+USCENTCOM Chief of Staff
+
+SECRET RETOUR Declassified on: 8 October 2025
+
+* Observation DTG: 300011:00ZMAY22
+
++ Aircraft Callsign:[__14a__|
+
+¢ Aircraft Location: 36S YE6914al22 4al
+
+¢ Aircraft Heading: -
+
+¢ Aircraft Altitude: -
+
+¢ Aircraft Airspeed: -
+
+¢ Relative Bearing or Clock Position: -
+
+¢ Range: -
+
+¢ Killbox & Keypad: -
+
+¢ Observed Activity Location: 36S YE68{(4aP2[ 4a]
+¢ Observed Activity Description: ONE PROBABLE SU-27/35 OBSERVED LANDING
+° Method of Observation: FMV
+
+¢ EEIs Observed: No
+
+© Number of EEIs:
+
+GENTEXT/OBSERVATION
+
+* Gentext: <S#REAT 0011Z,[ 44a ]OBSERVED ONE PROBABLE SU-27/35 LANDING IVO
+36S YE68i4e2 21 4a}
+
+WEATHER
+¢ Weather: €94235):WEATHER WAS NOT A FACTOR.
+
+3.5c, FOIA Exemption (b)(6)
+
+SECRET/RED TO USAT VEE
+MDR 25-0094 thru MDR 25-0099 / JS-250710-TM8S 10/17/25 009
+Approved for Release to AARO
+

@@ -1,0 +1,108 @@
+--- PAGE 1 ---
+Range Fouler Reporting
+
+Please complete this form to the best of your ability. If you do n
+please leave the field blank. {f there was more than one "group
+form for data collection purposes. You should receive a response
+
+Last Name, First Name Rank Squadron
+0-3 172 ATKS
+
+This information is for contact only. SPEAR sanitizes all re
+
+Declassified by MG Ri id A, Ha
+isc Please-de pot use-the purple
+“submit button above... Save and
+
+email the complete file manually
+
+Form | ~~ (sce below).
+
+ot have the requested information,
+
+" please report each on a separate
+within 5 business days.
+
+SIPR Emait Address Crew Position
+
+Other
+
+ports of identifying information.
+
+Absolutely no identifying information for aircrew or squadron will be recorded for analysis.
+
+09/04/20 21:09:00 Night ISR
+Date (mm/dd/yy) ~— Time of detection Day / Night Side No. Bune Mission Description (CAS, BFM, etc) LFE?
+{hh:mm:ss Z)
+N E 23819
+Contact Working Area Contact Lattute NS Contact Longitude EW = Contact Altitude Altitude Wind Dir at Wind
+(Ex: W-72 1A) ({DD.:MM:SS} {OD:MM:SS§}) (Ex; 22000) Constant? ene Alt Speed
+From)
+Please attempt to determine a Lat/Long for the contact at initial detection. We recommend
+using JMPS to reference the sensor-denived beanng and range relative to the bullseye you had Was the contact moving? Yes
+inuse, if that method is nof available, any reasonable derivation of location wil! work, but please
+be as specific as passible and make a note in the comments saction. These jocations may be . «
+used to cue other means of tracking. Dirschon(Spaed 168/277
+
+Radar Equipped:
+Stable Trackfile?:
+# of Contacts in "Group": 1
+EA Indications (Check all that apply):
+
+Oo oOd dq
+
+ECM . Letter False Others
+Are identifier Trackiles Ambiguous
+
+AIM-9x Self-Track: []
+ATFLIR Autotrack: [ ]
+
+Tally Achieved: [|
+
+(Ex. 090/15)
+
+Please check all that apply:
+
+Round: Moving Parts: O
+
+Square: C Metallic: |
+Balloon-shaped: O Markings: [_ |
+Wings/Airframe:[_| Transtucent: CD
+Other Shape:[_] Opaque:
+Apparent Propuision{ _| Reflective: |
+
+Please use the field below to describe the contact and any interaction in your own words with as much
+detail as possible. Please be sure to include any detail not incilded in questions above.
+
+Contact at 21:09z to 21:17z 04SEP2020. MGRS location 38P LT 7a). 43@hc)1.4¢ estimated lat/long
+[eyiza =: While at 23,819 HAT over the Gulf of Aden we tracked a round, cold object
+
+in IR traveling 168 degrees at 277 mph. It made a few abrupt directional changes during the 8 minute
+
+contact. Our sensor was aimed -39 degrees below our altitude wi
+
+ith a stant range of 6.17NM and ground
+
+range of 8.81KM. The IR sensor was set to black hot and the object in question was a bright white.
+
+Don't use the purple "submit" button! Save this form with filename "Date_Squadron_RF.paf” and email
+
+ 
+
+it fo 3.5, (b\(6) (Also in the global).
+
+Thank you for your time. Please ensure aif display tapes are rip,
+saved as a. .wmv (Example: 4 May VFA-106 HUD.wmy). Squa
+to the repository located at _ this link.
+
+For troubleshooting, calf
+
+ed for the entire time of interaction and
+ron intel personnel shail upload those files
+
+ 
+
+USCENTCOM 26-0028 Approved for Release to AARO - FOUG-/
+
+PA applies 03/16/26 000001
+
